@@ -2,38 +2,38 @@
 
 CSV와 Excel 파일을 연결하고 그래프와 원본 표를 한 화면에서 살펴보는 데스크톱 분석 도구입니다. 그래프에서 관심 구간을 선택하면 다른 파일의 관련 기록도 함께 표시됩니다.
 
-**첫 공식 공개 버전 v0.8.0** · Windows 11 x64 · 개인과 기업 모두 무료 · 로그인 없이 다운로드
+**최신 버전 v0.8.1** · Windows 11 x64 · 개인과 기업 모두 무료 · 로그인 없이 다운로드
 
 | 다운로드 | 처음 사용한다면 |
 |---|---|
-| **[Windows 설치 파일 받기](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-windows-x64-setup.exe)** | 이 파일 하나로 인터넷이 없는 PC에도 설치할 수 있습니다. |
-| **[실습 ZIP 받기](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-factory.zip)** | 완성된 대시보드와 가상 제조 데이터를 열어 아래 예제를 따라 해 보세요. |
+| **[Windows 설치 파일 받기](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-windows-x64-setup.exe)** | 이 파일 하나로 인터넷이 없는 PC에도 설치할 수 있습니다. |
+| **[실습 ZIP 받기](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-factory.zip)** | 완성된 대시보드와 가상 제조 데이터를 열어 아래 예제를 따라 해 보세요. |
 
-[화면 14장으로 미리 보기 (HTML)](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-walkthrough.html) · [설치 없이 쓰는 포터블 ZIP](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-windows-x64-portable.zip) · [파일 확인용 SHA-256](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/SHA256SUMS.txt) · [전체 다운로드](https://github.com/Raphiser/VizDami-Releases/releases/tag/v0.8.0)
+[화면 14장으로 미리 보기 (HTML)](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-walkthrough.html) · [설치 없이 쓰는 포터블 ZIP](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-windows-x64-portable.zip) · [파일 확인용 SHA-256](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/SHA256SUMS.txt) · [전체 다운로드](https://github.com/Raphiser/VizDami-Releases/releases/tag/v0.8.1)
 
-> 설치 파일과 앱은 코드 서명이 없는 시험판입니다. 회사 PC에서는 사내 반입 절차를 따르고, 실행이 차단되면 보안 설정을 유지한 채 IT 담당자에게 문의하세요. Windows 패키지 안의 README에는 이전 버전 링크가 남아 있으므로 **위의 v0.8.0 링크**를 이용하세요.
+> 설치 파일과 앱은 코드 서명이 없는 시험판입니다. 회사 PC에서는 사내 반입 절차를 따르고, 실행이 차단되면 보안 설정을 유지한 채 IT 담당자에게 문의하세요.
 
 ## 첫 대시보드 열기
 
-1. Windows 설치 파일을 실행하고 [사용권](LICENSE)을 확인한 뒤 설치합니다. 시작 메뉴에서 **VizDami**를 엽니다.
+1. Windows 설치 파일을 실행하고 [사용권](LICENSE)을 확인한 뒤 설치합니다. 바탕화면이나 시작 메뉴에서 **VizDami**를 엽니다.
 2. 실습 ZIP의 압축을 **모두 풀고** `demo` 폴더의 CSV와 분석 파일을 함께 두세요.
 3. 시작 화면에서 **저장한 분석 열기**를 누르고 `demo/08-연동결과.rvis`를 엽니다.
 
 화면 아래 두 표를 보세요. 설비 `EQ03`의 챔버 `CH02`에서 진행한 **품질검사 30건**과 같은 조건에서 측정한 **센서 기록 4,211건**이 선택돼 있습니다.
 
-![품질과 공정 연동 대시보드에서 설비별 불량 수량과 센서 측정값, 두 원본 표를 함께 보는 화면](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-dashboard.png)
+![품질과 공정 연동 대시보드에서 설비별 불량 수량과 센서 측정값, 두 원본 표를 함께 보는 화면](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-dashboard.png)
 
 ## 어느 설비에서 두께가 높아졌을까요?
 
 왼쪽 **페이지 → 설비 × 챔버 · 두께 관리**를 열고 **선택 해제**를 누르세요. 같은 그래프를 행과 열로 나눠 비교하는 기능을 **2차원 트렐리스**라고 합니다. 아래 화면에서는 행마다 설비가, 열마다 챔버가 달라집니다.
 
-![두께를 설비별 행과 챔버별 열로 나눈 차트. 셋째 행 둘째 열에 재검 대상이 빨간색으로 모여 있습니다.](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-trellis.png)
+![두께를 설비별 행과 챔버별 열로 나눈 차트. 셋째 행 둘째 열에 재검 대상이 빨간색으로 모여 있습니다.](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-trellis.png)
 
 1. 첫 화면의 **셋째 행, 둘째 열**을 보세요. `EQ03 × CH02`에서 두께가 상한선인 119 nm를 넘은 구간이 보입니다.
 2. 이 칸의 점 30개를 모두 감싸도록 드래그하고 **페이지 → 품질과 공정 연동**으로 돌아가세요. 두 표에 처음과 같은 기록이 표시됩니다.
 3. **설비센서 원본** 표의 제목을 누르고 **내보내기**에서 선택한 4,211행을 CSV로 저장하세요. 실습 ZIP의 `EQ03-CH02.csv`와 비교할 수 있습니다.
 
-두 화면은 macOS 앱에서 캡처했습니다. 실습 ZIP의 `VizDami-0.8.0-화면안내.html`을 브라우저로 열면 인터넷 없이도 처음부터 끝까지 따라 할 수 있습니다. 단계별 분석 파일 8개와 HTML·PowerPoint 보고서도 들어 있습니다.
+두 화면은 macOS 앱에서 캡처했습니다. 실습 ZIP의 `VizDami-0.8.1-화면안내.html`을 브라우저로 열면 인터넷 없이도 처음부터 끝까지 따라 할 수 있습니다. 단계별 분석 파일 8개와 HTML·PowerPoint 보고서도 들어 있습니다.
 
 <details>
 <summary><strong>내 CSV로 시작하기 · 서로 다른 두 표 연결하기</strong></summary>
@@ -50,7 +50,7 @@ CSV와 Excel 파일을 연결하고 그래프와 원본 표를 한 화면에서 
 
 4. **일치율 확인**에서 검사 720건 중 711건, 센서 100,000건 중 99,800건이 일치하는지 확인하세요. 짝이 없는 기록도 원본에 남습니다.
 5. 설비정보는 설비, PM이력은 설비와 챔버, 공정이력은 세 기준 모두로 연결하세요. **적용 전 검토 → 이전 분석 보관 후 적용**을 누릅니다.
-6. **빈 대시보드 만들기**에서 원하는 그래프와 표를 끌어 놓으세요. **이 차트의 데이터**에서 표를 고르고 **함께 강조**를 선택한 뒤 **편집 완료**를 누르세요.
+6. **빈 대시보드**에서 원하는 그래프와 표를 끌어 놓으세요. **이 차트의 데이터**에서 표를 고르고 **함께 강조**를 선택한 뒤 **편집 완료**를 누르세요.
 7. 두께를 비교하려면 품질검사 산점도의 가로축을 `검사일`, 세로축을 `두께(nm)`, 색상을 `판정`으로 정하세요. **차트 도구 → 그룹별로 나눠 보기 · Trellis**에서 가로 기준에 `Chamber`, 세로 기준에 `EQP_ID`를 넣습니다. 한 화면에 4열, 3행을 지정하면 24개 조합이 두 페이지에 나뉩니다.
 
 </details>
@@ -58,11 +58,11 @@ CSV와 Excel 파일을 연결하고 그래프와 원본 표를 한 화면에서 
 <details>
 <summary><strong>다른 실습 · 직접 배치한 대시보드와 자동 대시보드 비교하기</strong></summary>
 
-[추가 예제 ZIP](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.0/VizDami-0.8.0-samples.zip)을 모두 풀고 `00-시작하기.html`을 여세요. `lot_quality.csv`와 분석 파일들은 같은 폴더에 둡니다.
+[추가 예제 ZIP](https://github.com/Raphiser/VizDami-Releases/releases/download/v0.8.1/VizDami-0.8.1-samples.zip)을 모두 풀고 `00-시작하기.html`을 여세요. `lot_quality.csv`와 분석 파일들은 같은 폴더에 둡니다.
 
 - **저장한 분석 열기**에서 `quality_manual_and_auto.rvis`를 열면 첫 페이지는 직접 배치한 화면, 둘째 페이지는 자동으로 만든 화면입니다.
 - 첫 페이지에서 `EQ-03` 막대를 누르면 검사 120건이 선택됩니다. 선택을 해제하고 교차표에서 **가동 2라인 × 재검**을 누르면 24건이 선택됩니다.
-- 직접 만들려면 **데이터 불러오기 → 분석 시작 → 빈 대시보드 만들기**를 선택하세요. 그래프와 표를 끌어 놓고 **자유 배치**에서 크기와 위치를 정한 뒤 **편집 완료**를 누르세요.
+- 직접 만들려면 **데이터 불러오기 → 분석 시작 → 빈 대시보드**를 선택하세요. 그래프와 표를 끌어 놓고 **자유 배치**에서 크기와 위치를 정한 뒤 **편집 완료**를 누르세요.
 
 </details>
 
@@ -75,7 +75,7 @@ CSV와 Excel 파일을 연결하고 그래프와 원본 표를 한 화면에서 
 <details>
 <summary>이전 설치판을 사용 중이거나 Mac 시험용 패키지를 받은 경우</summary>
 
-- 0.7.1과 0.7.2는 기존 폴더에 설치할 수 있습니다. 0.7.0은 기존 앱을 제거하거나 새 폴더를 선택하세요. 이전 런타임 DLL이 남은 폴더에는 설치할 수 없습니다.
+- 0.7.1부터 0.8.0까지는 기존 폴더에 설치할 수 있습니다. 0.7.0은 기존 앱을 제거하거나 새 폴더를 선택하세요. 이전 런타임 DLL이 남은 폴더에는 설치할 수 없습니다.
 - Apple Silicon Mac 시험용 패키지를 별도로 받았다면 ZIP을 풀고 `VizDami.app`을 엽니다. 임시 서명을 사용하며 Apple 공증을 받지 않았습니다. 사용권과 고지는 앱 패키지의 `Contents/Resources`에 있습니다.
 
 </details>
